@@ -1,0 +1,953 @@
+## Footprint report - date 2026-12-17T22:49:09
+## Printed by KiCad version 10.0.3
+## Unit = mm, Angle = deg.
+
+$BeginDESCRIPTION
+
+$BOARD
+upper_left_corner 66.578410 62.557854
+$EndBOARD
+
+$MODULE ANT0
+reference ANT0
+value 25X48MM_NFC_ANTENNA
+footprint 25X48MM_NFC
+attribut virtual
+position 92.518770 105.635000  orientation 90.00
+layer back
+$PAD "P$1"
+Shape Rect Layer back
+position -0.635000 13.335000 size  0.750000  0.300000 orientation 0.00
+drill  0.000000
+shape_offset  0.000000  0.000000
+$EndPAD
+$PAD "P$2"
+Shape Circle Layer both
+position  0.635000  9.525000 size  0.808000  0.808000 orientation 90.00
+drill  0.300000
+shape_offset  0.000000  0.000000
+$EndPAD
+$EndMODULE ANT0
+
+$MODULE C1
+reference C1
+value 220 nf
+footprint C0603_348
+attribut virtual
+position 114.800000 102.414212  orientation 180.00
+layer back
+$PAD "1"
+Shape Rect Layer back
+position -0.850000  0.000000 size  1.100000  1.000000 orientation 180.00
+drill  0.000000
+shape_offset  0.000000  0.000000
+$EndPAD
+$PAD "2"
+Shape Rect Layer back
+position  0.850000  0.000000 size  1.100000  1.000000 orientation 180.00
+drill  0.000000
+shape_offset  0.000000  0.000000
+$EndPAD
+$EndMODULE C1
+
+$MODULE G***
+reference G***
+value LOGO
+footprint LOGO
+attribut virtual
+position 141.641200 100.853200  orientation 20.00
+layer front
+$EndMODULE G***
+
+$MODULE G***
+reference G***
+value LOGO
+footprint LOGO
+attribut virtual
+position 78.573197 103.176055  orientation 0.00
+layer back
+$EndMODULE G***
+
+$MODULE G***
+reference G***
+value LOGO
+footprint LOGO
+attribut virtual
+position 161.016959 106.716109  orientation 180.00
+layer back
+$EndMODULE G***
+
+$MODULE G***
+reference G***
+value LOGO
+footprint LOGO
+attribut virtual
+position 138.457371 85.677342  orientation 180.00
+layer back
+$EndMODULE G***
+
+$MODULE G***
+reference G***
+value LOGO
+footprint LOGO
+attribut virtual
+position 97.221200 107.064000  orientation 180.00
+layer back
+$EndMODULE G***
+
+$MODULE G***
+reference G***
+value LOGO
+footprint LOGO
+attribut virtual
+position 119.500000 123.500000  orientation 180.00
+layer back
+$EndMODULE G***
+
+$MODULE G***
+reference G***
+value LOGO
+footprint LOGO
+attribut virtual
+position 107.000000 105.590800  orientation -160.00
+layer back
+$EndMODULE G***
+
+$MODULE G***
+reference G***
+value LOGO
+footprint LOGO
+attribut virtual
+position 122.500000 96.500000  orientation 92.00
+layer front
+$EndMODULE G***
+
+$MODULE G***
+reference G***
+value LOGO
+footprint LOGO
+attribut virtual
+position 91.000000 118.500000  orientation 0.00
+layer front
+$EndMODULE G***
+
+$MODULE G***
+reference G***
+value LOGO
+footprint LOGO
+attribut virtual
+position 129.500000 107.000000  orientation 0.00
+layer front
+$EndMODULE G***
+
+$MODULE LED1
+reference LED1
+value 
+footprint SML0805_259
+attribut virtual
+position 120.500000 124.000000  orientation 20.00
+layer back
+$PAD "A"
+Shape Rect Layer back
+position  1.050001  0.000000 size  1.200000  1.200000 orientation 20.00
+drill  0.000000
+shape_offset  0.000000  0.000000
+$EndPAD
+$PAD "C"
+Shape Rect Layer back
+position -1.050001  0.000000 size  1.200000  1.200000 orientation 20.00
+drill  0.000000
+shape_offset  0.000000  0.000000
+$EndPAD
+$EndMODULE LED1
+
+$MODULE NT3H1101
+reference NT3H1101
+value NT3H
+footprint XQFN8
+attribut virtual
+position 115.800000 105.014212  orientation 0.00
+layer back
+$PAD "FD"
+Shape Rect Layer back
+position  0.000000 -0.600000 size  0.450000  0.270000 orientation 90.00
+drill  0.000000
+shape_offset  0.000000  0.000000
+$EndPAD
+$PAD "LA"
+Shape Rect Layer back
+position -0.600000  0.550000 size  0.450000  0.370000 orientation 180.00
+drill  0.000000
+shape_offset  0.000000  0.000000
+$EndPAD
+$PAD "LB"
+Shape Rect Layer back
+position  0.000000  0.600000 size  0.450000  0.270000 orientation 270.00
+drill  0.000000
+shape_offset  0.000000  0.000000
+$EndPAD
+$PAD "SCL"
+Shape Rect Layer back
+position -0.600000 -0.500000 size  0.450000  0.270000 orientation 180.00
+drill  0.000000
+shape_offset  0.000000  0.000000
+$EndPAD
+$PAD "SDA"
+Shape Rect Layer back
+position  0.600000 -0.500000 size  0.450000  0.270000 orientation 0.00
+drill  0.000000
+shape_offset  0.000000  0.000000
+$EndPAD
+$PAD "VCC"
+Shape Rect Layer back
+position  0.600000  0.000000 size  0.450000  0.270000 orientation 0.00
+drill  0.000000
+shape_offset  0.000000  0.000000
+$EndPAD
+$PAD "VOUT"
+Shape Rect Layer back
+position  0.600000  0.500000 size  0.450000  0.270000 orientation 0.00
+drill  0.000000
+shape_offset  0.000000  0.000000
+$EndPAD
+$PAD "VSS"
+Shape Rect Layer back
+position -0.600000  0.000000 size  0.450000  0.270000 orientation 180.00
+drill  0.000000
+shape_offset  0.000000  0.000000
+$EndPAD
+$EndMODULE NT3H1101
+
+$MODULE R1
+reference R1
+value 47 Ω
+footprint R0603_348
+attribut virtual
+position 119.300000 102.414212  orientation 0.00
+layer back
+$PAD "1"
+Shape Rect Layer back
+position -0.850000  0.000000 size  1.000000  1.100000 orientation 0.00
+drill  0.000000
+shape_offset  0.000000  0.000000
+$EndPAD
+$PAD "2"
+Shape Rect Layer back
+position  0.850000  0.000000 size  1.000000  1.100000 orientation 0.00
+drill  0.000000
+shape_offset  0.000000  0.000000
+$EndPAD
+$EndMODULE R1
+
+$MODULE REF**
+reference REF**
+value MountingHole_2.7mm_Pad_Via
+footprint MountingHole:MountingHole_2.7mm_Pad_Via
+attribut virtual
+position 162.025000 84.931891  orientation 0.00
+layer front
+$PAD "1"
+Shape Circle Layer both
+position -2.025000  0.000000 size  0.800000  0.800000 orientation 0.00
+drill  0.500000
+shape_offset  0.000000  0.000000
+$EndPAD
+$PAD "1"
+Shape Circle Layer both
+position -1.431891 -1.431891 size  0.800000  0.800000 orientation 0.00
+drill  0.500000
+shape_offset  0.000000  0.000000
+$EndPAD
+$PAD "1"
+Shape Circle Layer both
+position -1.431891  1.431891 size  0.800000  0.800000 orientation 0.00
+drill  0.500000
+shape_offset  0.000000  0.000000
+$EndPAD
+$PAD "1"
+Shape Circle Layer both
+position  0.000000 -2.025000 size  0.800000  0.800000 orientation 0.00
+drill  0.500000
+shape_offset  0.000000  0.000000
+$EndPAD
+$PAD "1"
+Shape Circle Layer both
+position  0.000000  0.000000 size  5.400000  5.400000 orientation 0.00
+drill  2.700000
+shape_offset  0.000000  0.000000
+$EndPAD
+$PAD "1"
+Shape Circle Layer both
+position  0.000000  2.025000 size  0.800000  0.800000 orientation 0.00
+drill  0.500000
+shape_offset  0.000000  0.000000
+$EndPAD
+$PAD "1"
+Shape Circle Layer both
+position  1.431891 -1.431891 size  0.800000  0.800000 orientation 0.00
+drill  0.500000
+shape_offset  0.000000  0.000000
+$EndPAD
+$PAD "1"
+Shape Circle Layer both
+position  1.431891  1.431891 size  0.800000  0.800000 orientation 0.00
+drill  0.500000
+shape_offset  0.000000  0.000000
+$EndPAD
+$PAD "1"
+Shape Circle Layer both
+position  2.025000  0.000000 size  0.800000  0.800000 orientation 0.00
+drill  0.500000
+shape_offset  0.000000  0.000000
+$EndPAD
+$EndMODULE REF**
+
+$MODULE REF**
+reference REF**
+value QFN-56-1EP_7x7mm_P0.4mm_EP3.2x3.2mm
+footprint QFN-56-1EP_7x7mm_P0.4mm_EP3.2x3.2mm
+attribut smd
+position 123.485576 99.570400  orientation 0.00
+layer front
+$PAD ""
+Shape Roundrect Layer nocopper
+position -0.800000 -0.800000 size  1.290000  1.290000 orientation 0.00
+drill  0.000000
+shape_offset  0.000000  0.000000
+$EndPAD
+$PAD ""
+Shape Roundrect Layer nocopper
+position -0.800000  0.800000 size  1.290000  1.290000 orientation 0.00
+drill  0.000000
+shape_offset  0.000000  0.000000
+$EndPAD
+$PAD ""
+Shape Roundrect Layer nocopper
+position  0.800000 -0.800000 size  1.290000  1.290000 orientation 0.00
+drill  0.000000
+shape_offset  0.000000  0.000000
+$EndPAD
+$PAD ""
+Shape Roundrect Layer nocopper
+position  0.800000  0.800000 size  1.290000  1.290000 orientation 0.00
+drill  0.000000
+shape_offset  0.000000  0.000000
+$EndPAD
+$PAD "1"
+Shape Roundrect Layer front
+position -3.437500 -2.600000 size  0.875000  0.200000 orientation 0.00
+drill  0.000000
+shape_offset  0.000000  0.000000
+$EndPAD
+$PAD "2"
+Shape Roundrect Layer front
+position -3.437500 -2.200000 size  0.875000  0.200000 orientation 0.00
+drill  0.000000
+shape_offset  0.000000  0.000000
+$EndPAD
+$PAD "3"
+Shape Roundrect Layer front
+position -3.437500 -1.800000 size  0.875000  0.200000 orientation 0.00
+drill  0.000000
+shape_offset  0.000000  0.000000
+$EndPAD
+$PAD "4"
+Shape Roundrect Layer front
+position -3.437500 -1.400000 size  0.875000  0.200000 orientation 0.00
+drill  0.000000
+shape_offset  0.000000  0.000000
+$EndPAD
+$PAD "5"
+Shape Roundrect Layer front
+position -3.437500 -1.000000 size  0.875000  0.200000 orientation 0.00
+drill  0.000000
+shape_offset  0.000000  0.000000
+$EndPAD
+$PAD "6"
+Shape Roundrect Layer front
+position -3.437500 -0.600000 size  0.875000  0.200000 orientation 0.00
+drill  0.000000
+shape_offset  0.000000  0.000000
+$EndPAD
+$PAD "7"
+Shape Roundrect Layer front
+position -3.437500 -0.200000 size  0.875000  0.200000 orientation 0.00
+drill  0.000000
+shape_offset  0.000000  0.000000
+$EndPAD
+$PAD "8"
+Shape Roundrect Layer front
+position -3.437500  0.200000 size  0.875000  0.200000 orientation 0.00
+drill  0.000000
+shape_offset  0.000000  0.000000
+$EndPAD
+$PAD "9"
+Shape Roundrect Layer front
+position -3.437500  0.600000 size  0.875000  0.200000 orientation 0.00
+drill  0.000000
+shape_offset  0.000000  0.000000
+$EndPAD
+$PAD "10"
+Shape Roundrect Layer front
+position -3.437500  1.000000 size  0.875000  0.200000 orientation 0.00
+drill  0.000000
+shape_offset  0.000000  0.000000
+$EndPAD
+$PAD "11"
+Shape Roundrect Layer front
+position -3.437500  1.400000 size  0.875000  0.200000 orientation 0.00
+drill  0.000000
+shape_offset  0.000000  0.000000
+$EndPAD
+$PAD "12"
+Shape Roundrect Layer front
+position -3.437500  1.800000 size  0.875000  0.200000 orientation 0.00
+drill  0.000000
+shape_offset  0.000000  0.000000
+$EndPAD
+$PAD "13"
+Shape Roundrect Layer front
+position -3.437500  2.200000 size  0.875000  0.200000 orientation 0.00
+drill  0.000000
+shape_offset  0.000000  0.000000
+$EndPAD
+$PAD "14"
+Shape Roundrect Layer front
+position -3.437500  2.600000 size  0.875000  0.200000 orientation 0.00
+drill  0.000000
+shape_offset  0.000000  0.000000
+$EndPAD
+$PAD "15"
+Shape Roundrect Layer front
+position -2.600000  3.437500 size  0.200000  0.875000 orientation 0.00
+drill  0.000000
+shape_offset  0.000000  0.000000
+$EndPAD
+$PAD "16"
+Shape Roundrect Layer front
+position -2.200000  3.437500 size  0.200000  0.875000 orientation 0.00
+drill  0.000000
+shape_offset  0.000000  0.000000
+$EndPAD
+$PAD "17"
+Shape Roundrect Layer front
+position -1.800000  3.437500 size  0.200000  0.875000 orientation 0.00
+drill  0.000000
+shape_offset  0.000000  0.000000
+$EndPAD
+$PAD "18"
+Shape Roundrect Layer front
+position -1.400000  3.437500 size  0.200000  0.875000 orientation 0.00
+drill  0.000000
+shape_offset  0.000000  0.000000
+$EndPAD
+$PAD "19"
+Shape Roundrect Layer front
+position -1.000000  3.437500 size  0.200000  0.875000 orientation 0.00
+drill  0.000000
+shape_offset  0.000000  0.000000
+$EndPAD
+$PAD "20"
+Shape Roundrect Layer front
+position -0.600000  3.437500 size  0.200000  0.875000 orientation 0.00
+drill  0.000000
+shape_offset  0.000000  0.000000
+$EndPAD
+$PAD "21"
+Shape Roundrect Layer front
+position -0.200000  3.437500 size  0.200000  0.875000 orientation 0.00
+drill  0.000000
+shape_offset  0.000000  0.000000
+$EndPAD
+$PAD "22"
+Shape Roundrect Layer front
+position  0.200000  3.437500 size  0.200000  0.875000 orientation 0.00
+drill  0.000000
+shape_offset  0.000000  0.000000
+$EndPAD
+$PAD "23"
+Shape Roundrect Layer front
+position  0.600000  3.437500 size  0.200000  0.875000 orientation 0.00
+drill  0.000000
+shape_offset  0.000000  0.000000
+$EndPAD
+$PAD "24"
+Shape Roundrect Layer front
+position  1.000000  3.437500 size  0.200000  0.875000 orientation 0.00
+drill  0.000000
+shape_offset  0.000000  0.000000
+$EndPAD
+$PAD "25"
+Shape Roundrect Layer front
+position  1.400000  3.437500 size  0.200000  0.875000 orientation 0.00
+drill  0.000000
+shape_offset  0.000000  0.000000
+$EndPAD
+$PAD "26"
+Shape Roundrect Layer front
+position  1.800000  3.437500 size  0.200000  0.875000 orientation 0.00
+drill  0.000000
+shape_offset  0.000000  0.000000
+$EndPAD
+$PAD "27"
+Shape Roundrect Layer front
+position  2.200000  3.437500 size  0.200000  0.875000 orientation 0.00
+drill  0.000000
+shape_offset  0.000000  0.000000
+$EndPAD
+$PAD "28"
+Shape Roundrect Layer front
+position  2.600000  3.437500 size  0.200000  0.875000 orientation 0.00
+drill  0.000000
+shape_offset  0.000000  0.000000
+$EndPAD
+$PAD "29"
+Shape Roundrect Layer front
+position  3.437500  2.600000 size  0.875000  0.200000 orientation 0.00
+drill  0.000000
+shape_offset  0.000000  0.000000
+$EndPAD
+$PAD "30"
+Shape Roundrect Layer front
+position  3.437500  2.200000 size  0.875000  0.200000 orientation 0.00
+drill  0.000000
+shape_offset  0.000000  0.000000
+$EndPAD
+$PAD "31"
+Shape Roundrect Layer front
+position  3.437500  1.800000 size  0.875000  0.200000 orientation 0.00
+drill  0.000000
+shape_offset  0.000000  0.000000
+$EndPAD
+$PAD "32"
+Shape Roundrect Layer front
+position  3.437500  1.400000 size  0.875000  0.200000 orientation 0.00
+drill  0.000000
+shape_offset  0.000000  0.000000
+$EndPAD
+$PAD "33"
+Shape Roundrect Layer front
+position  3.437500  1.000000 size  0.875000  0.200000 orientation 0.00
+drill  0.000000
+shape_offset  0.000000  0.000000
+$EndPAD
+$PAD "34"
+Shape Roundrect Layer front
+position  3.437500  0.600000 size  0.875000  0.200000 orientation 0.00
+drill  0.000000
+shape_offset  0.000000  0.000000
+$EndPAD
+$PAD "35"
+Shape Roundrect Layer front
+position  3.437500  0.200000 size  0.875000  0.200000 orientation 0.00
+drill  0.000000
+shape_offset  0.000000  0.000000
+$EndPAD
+$PAD "36"
+Shape Roundrect Layer front
+position  3.437500 -0.200000 size  0.875000  0.200000 orientation 0.00
+drill  0.000000
+shape_offset  0.000000  0.000000
+$EndPAD
+$PAD "37"
+Shape Roundrect Layer front
+position  3.437500 -0.600000 size  0.875000  0.200000 orientation 0.00
+drill  0.000000
+shape_offset  0.000000  0.000000
+$EndPAD
+$PAD "38"
+Shape Roundrect Layer front
+position  3.437500 -1.000000 size  0.875000  0.200000 orientation 0.00
+drill  0.000000
+shape_offset  0.000000  0.000000
+$EndPAD
+$PAD "39"
+Shape Roundrect Layer front
+position  3.437500 -1.400000 size  0.875000  0.200000 orientation 0.00
+drill  0.000000
+shape_offset  0.000000  0.000000
+$EndPAD
+$PAD "40"
+Shape Roundrect Layer front
+position  3.437500 -1.800000 size  0.875000  0.200000 orientation 0.00
+drill  0.000000
+shape_offset  0.000000  0.000000
+$EndPAD
+$PAD "41"
+Shape Roundrect Layer front
+position  3.437500 -2.200000 size  0.875000  0.200000 orientation 0.00
+drill  0.000000
+shape_offset  0.000000  0.000000
+$EndPAD
+$PAD "42"
+Shape Roundrect Layer front
+position  3.437500 -2.600000 size  0.875000  0.200000 orientation 0.00
+drill  0.000000
+shape_offset  0.000000  0.000000
+$EndPAD
+$PAD "43"
+Shape Roundrect Layer front
+position  2.600000 -3.437500 size  0.200000  0.875000 orientation 0.00
+drill  0.000000
+shape_offset  0.000000  0.000000
+$EndPAD
+$PAD "44"
+Shape Roundrect Layer front
+position  2.200000 -3.437500 size  0.200000  0.875000 orientation 0.00
+drill  0.000000
+shape_offset  0.000000  0.000000
+$EndPAD
+$PAD "45"
+Shape Roundrect Layer front
+position  1.800000 -3.437500 size  0.200000  0.875000 orientation 0.00
+drill  0.000000
+shape_offset  0.000000  0.000000
+$EndPAD
+$PAD "46"
+Shape Roundrect Layer front
+position  1.400000 -3.437500 size  0.200000  0.875000 orientation 0.00
+drill  0.000000
+shape_offset  0.000000  0.000000
+$EndPAD
+$PAD "47"
+Shape Roundrect Layer front
+position  1.000000 -3.437500 size  0.200000  0.875000 orientation 0.00
+drill  0.000000
+shape_offset  0.000000  0.000000
+$EndPAD
+$PAD "48"
+Shape Roundrect Layer front
+position  0.600000 -3.437500 size  0.200000  0.875000 orientation 0.00
+drill  0.000000
+shape_offset  0.000000  0.000000
+$EndPAD
+$PAD "49"
+Shape Roundrect Layer front
+position  0.200000 -3.437500 size  0.200000  0.875000 orientation 0.00
+drill  0.000000
+shape_offset  0.000000  0.000000
+$EndPAD
+$PAD "50"
+Shape Roundrect Layer front
+position -0.200000 -3.437500 size  0.200000  0.875000 orientation 0.00
+drill  0.000000
+shape_offset  0.000000  0.000000
+$EndPAD
+$PAD "51"
+Shape Roundrect Layer front
+position -0.600000 -3.437500 size  0.200000  0.875000 orientation 0.00
+drill  0.000000
+shape_offset  0.000000  0.000000
+$EndPAD
+$PAD "52"
+Shape Roundrect Layer front
+position -1.000000 -3.437500 size  0.200000  0.875000 orientation 0.00
+drill  0.000000
+shape_offset  0.000000  0.000000
+$EndPAD
+$PAD "53"
+Shape Roundrect Layer front
+position -1.400000 -3.437500 size  0.200000  0.875000 orientation 0.00
+drill  0.000000
+shape_offset  0.000000  0.000000
+$EndPAD
+$PAD "54"
+Shape Roundrect Layer front
+position -1.800000 -3.437500 size  0.200000  0.875000 orientation 0.00
+drill  0.000000
+shape_offset  0.000000  0.000000
+$EndPAD
+$PAD "55"
+Shape Roundrect Layer front
+position -2.200000 -3.437500 size  0.200000  0.875000 orientation 0.00
+drill  0.000000
+shape_offset  0.000000  0.000000
+$EndPAD
+$PAD "56"
+Shape Roundrect Layer front
+position -2.600000 -3.437500 size  0.200000  0.875000 orientation 0.00
+drill  0.000000
+shape_offset  0.000000  0.000000
+$EndPAD
+$PAD "57"
+Shape Rect Layer front
+position  0.000000  0.000000 size  3.200000  3.200000 orientation 0.00
+drill  0.000000
+shape_offset  0.000000  0.000000
+$EndPAD
+$EndMODULE REF**
+
+$MODULE REF**
+reference REF**
+value CP_Elec_3x5.3
+footprint Capacitor_SMD:CP_Elec_3x5.3
+attribut smd
+position 162.000000 104.000000  orientation 0.00
+layer back
+$PAD "1"
+Shape Rect Layer back
+position -1.500000  0.000000 size  2.200000  1.600000 orientation 0.00
+drill  0.000000
+shape_offset  0.000000  0.000000
+$EndPAD
+$PAD "2"
+Shape Rect Layer back
+position  1.500000  0.000000 size  2.200000  1.600000 orientation 0.00
+drill  0.000000
+shape_offset  0.000000  0.000000
+$EndPAD
+$EndMODULE REF**
+
+$MODULE REF**
+reference REF**
+value CP_Elec_3x5.3
+footprint Capacitor_SMD:CP_Elec_3x5.3
+attribut smd
+position 162.000000 99.500000  orientation 0.00
+layer back
+$PAD "1"
+Shape Rect Layer back
+position -1.500000  0.000000 size  2.200000  1.600000 orientation 0.00
+drill  0.000000
+shape_offset  0.000000  0.000000
+$EndPAD
+$PAD "2"
+Shape Rect Layer back
+position  1.500000  0.000000 size  2.200000  1.600000 orientation 0.00
+drill  0.000000
+shape_offset  0.000000  0.000000
+$EndPAD
+$EndMODULE REF**
+
+$MODULE REF**
+reference REF**
+value C_0402_1005Metric_Pad0.74x0.62mm_HandSolder
+footprint Capacitor_SMD:C_0402_1005Metric_Pad0.74x0.62mm_HandSolder
+attribut smd
+position 164.000000 115.500000  orientation 180.00
+layer back
+$PAD "1"
+Shape Roundrect Layer back
+position -0.567500  0.000000 size  0.735000  0.620000 orientation 180.00
+drill  0.000000
+shape_offset  0.000000  0.000000
+$EndPAD
+$PAD "2"
+Shape Roundrect Layer back
+position  0.567500  0.000000 size  0.735000  0.620000 orientation 180.00
+drill  0.000000
+shape_offset  0.000000  0.000000
+$EndPAD
+$EndMODULE REF**
+
+$MODULE REF**
+reference REF**
+value C_0402_1005Metric_Pad0.74x0.62mm_HandSolder
+footprint Capacitor_SMD:C_0402_1005Metric_Pad0.74x0.62mm_HandSolder
+attribut smd
+position 164.000000 117.500000  orientation 180.00
+layer back
+$PAD "1"
+Shape Roundrect Layer back
+position -0.567500  0.000000 size  0.735000  0.620000 orientation 180.00
+drill  0.000000
+shape_offset  0.000000  0.000000
+$EndPAD
+$PAD "2"
+Shape Roundrect Layer back
+position  0.567500  0.000000 size  0.735000  0.620000 orientation 180.00
+drill  0.000000
+shape_offset  0.000000  0.000000
+$EndPAD
+$EndMODULE REF**
+
+$MODULE REF**
+reference REF**
+value CP_Elec_3x5.3
+footprint Capacitor_SMD:CP_Elec_3x5.3
+attribut smd
+position 162.000000 95.000000  orientation 0.00
+layer back
+$PAD "1"
+Shape Rect Layer back
+position -1.500000  0.000000 size  2.200000  1.600000 orientation 0.00
+drill  0.000000
+shape_offset  0.000000  0.000000
+$EndPAD
+$PAD "2"
+Shape Rect Layer back
+position  1.500000  0.000000 size  2.200000  1.600000 orientation 0.00
+drill  0.000000
+shape_offset  0.000000  0.000000
+$EndPAD
+$EndMODULE REF**
+
+$MODULE REF**
+reference REF**
+value C_0402_1005Metric_Pad0.74x0.62mm_HandSolder
+footprint Capacitor_SMD:C_0402_1005Metric_Pad0.74x0.62mm_HandSolder
+attribut smd
+position 164.000000 126.500000  orientation 180.00
+layer back
+$PAD "1"
+Shape Roundrect Layer back
+position -0.567500  0.000000 size  0.735000  0.620000 orientation 180.00
+drill  0.000000
+shape_offset  0.000000  0.000000
+$EndPAD
+$PAD "2"
+Shape Roundrect Layer back
+position  0.567500  0.000000 size  0.735000  0.620000 orientation 180.00
+drill  0.000000
+shape_offset  0.000000  0.000000
+$EndPAD
+$EndMODULE REF**
+
+$MODULE REF**
+reference REF**
+value C_0402_1005Metric_Pad0.74x0.62mm_HandSolder
+footprint Capacitor_SMD:C_0402_1005Metric_Pad0.74x0.62mm_HandSolder
+attribut smd
+position 164.000000 113.500000  orientation 180.00
+layer back
+$PAD "1"
+Shape Roundrect Layer back
+position -0.567500  0.000000 size  0.735000  0.620000 orientation 180.00
+drill  0.000000
+shape_offset  0.000000  0.000000
+$EndPAD
+$PAD "2"
+Shape Roundrect Layer back
+position  0.567500  0.000000 size  0.735000  0.620000 orientation 180.00
+drill  0.000000
+shape_offset  0.000000  0.000000
+$EndPAD
+$EndMODULE REF**
+
+$MODULE REF**
+reference REF**
+value C_0402_1005Metric_Pad0.74x0.62mm_HandSolder
+footprint Capacitor_SMD:C_0402_1005Metric_Pad0.74x0.62mm_HandSolder
+attribut smd
+position 164.000000 111.500000  orientation 180.00
+layer back
+$PAD "1"
+Shape Roundrect Layer back
+position -0.567500  0.000000 size  0.735000  0.620000 orientation 180.00
+drill  0.000000
+shape_offset  0.000000  0.000000
+$EndPAD
+$PAD "2"
+Shape Roundrect Layer back
+position  0.567500  0.000000 size  0.735000  0.620000 orientation 180.00
+drill  0.000000
+shape_offset  0.000000  0.000000
+$EndPAD
+$EndMODULE REF**
+
+$MODULE REF**
+reference REF**
+value C_0402_1005Metric_Pad0.74x0.62mm_HandSolder
+footprint Capacitor_SMD:C_0402_1005Metric_Pad0.74x0.62mm_HandSolder
+attribut smd
+position 163.500000 129.000000  orientation 180.00
+layer back
+$PAD "1"
+Shape Roundrect Layer back
+position -0.567500  0.000000 size  0.735000  0.620000 orientation 180.00
+drill  0.000000
+shape_offset  0.000000  0.000000
+$EndPAD
+$PAD "2"
+Shape Roundrect Layer back
+position  0.567500  0.000000 size  0.735000  0.620000 orientation 180.00
+drill  0.000000
+shape_offset  0.000000  0.000000
+$EndPAD
+$EndMODULE REF**
+
+$MODULE REF**
+reference REF**
+value CP_Elec_3x5.3
+footprint Capacitor_SMD:CP_Elec_3x5.3
+attribut smd
+position 162.000000 90.500000  orientation 0.00
+layer back
+$PAD "1"
+Shape Rect Layer back
+position -1.500000  0.000000 size  2.200000  1.600000 orientation 0.00
+drill  0.000000
+shape_offset  0.000000  0.000000
+$EndPAD
+$PAD "2"
+Shape Rect Layer back
+position  1.500000  0.000000 size  2.200000  1.600000 orientation 0.00
+drill  0.000000
+shape_offset  0.000000  0.000000
+$EndPAD
+$EndMODULE REF**
+
+$MODULE REF**
+reference REF**
+value C_0402_1005Metric_Pad0.74x0.62mm_HandSolder
+footprint Capacitor_SMD:C_0402_1005Metric_Pad0.74x0.62mm_HandSolder
+attribut smd
+position 164.000000 120.000000  orientation 180.00
+layer back
+$PAD "1"
+Shape Roundrect Layer back
+position -0.567500  0.000000 size  0.735000  0.620000 orientation 180.00
+drill  0.000000
+shape_offset  0.000000  0.000000
+$EndPAD
+$PAD "2"
+Shape Roundrect Layer back
+position  0.567500  0.000000 size  0.735000  0.620000 orientation 180.00
+drill  0.000000
+shape_offset  0.000000  0.000000
+$EndPAD
+$EndMODULE REF**
+
+$MODULE REF**
+reference REF**
+value C_0402_1005Metric_Pad0.74x0.62mm_HandSolder
+footprint Capacitor_SMD:C_0402_1005Metric_Pad0.74x0.62mm_HandSolder
+attribut smd
+position 164.000000 122.500000  orientation 180.00
+layer back
+$PAD "1"
+Shape Roundrect Layer back
+position -0.567500  0.000000 size  0.735000  0.620000 orientation 180.00
+drill  0.000000
+shape_offset  0.000000  0.000000
+$EndPAD
+$PAD "2"
+Shape Roundrect Layer back
+position  0.567500  0.000000 size  0.735000  0.620000 orientation 180.00
+drill  0.000000
+shape_offset  0.000000  0.000000
+$EndPAD
+$EndMODULE REF**
+
+$MODULE REF**
+reference REF**
+value C_0402_1005Metric_Pad0.74x0.62mm_HandSolder
+footprint Capacitor_SMD:C_0402_1005Metric_Pad0.74x0.62mm_HandSolder
+attribut smd
+position 164.000000 124.500000  orientation 180.00
+layer back
+$PAD "1"
+Shape Roundrect Layer back
+position -0.567500  0.000000 size  0.735000  0.620000 orientation 180.00
+drill  0.000000
+shape_offset  0.000000  0.000000
+$EndPAD
+$PAD "2"
+Shape Roundrect Layer back
+position  0.567500  0.000000 size  0.735000  0.620000 orientation 180.00
+drill  0.000000
+shape_offset  0.000000  0.000000
+$EndPAD
+$EndMODULE REF**
+
+$EndDESCRIPTION
